@@ -1,16 +1,24 @@
-## Hi there 👋
+# About Me
 
-<!--
-**raywhoelse/raywhoelse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I am a developer with experience in enterprise software development and open-source framework engineering.
 
-Here are some ideas to get you started:
+## Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 2017 - 2020: Studied at Xi'an Jiaotong University.
+
+## Work and Project Experience
+
+- 2022 - 2025: Worked at IBM, with experience collaborating in an English-speaking work environment.
+- 2024 - 2025: Participated in the development of the Camel framework.
+
+## Strengths
+
+- Experience in enterprise-level software development and engineering workflows.
+- Hands-on experience contributing to open-source framework development.
+- Able to communicate and collaborate effectively in an English-speaking technical environment.
+
+##Email
+hanrui15765510320@gmail.com
+
+##Name
+Rui.Han
